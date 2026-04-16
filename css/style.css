@@ -655,15 +655,24 @@ body {
   color: var(--color-text-tertiary);
 }
 
-/* Album art placeholder */
+/* Album art */
 .chart-entry__image {
   width: 50px;
   height: 50px;
   border-radius: 3px;
   margin-left: auto;
+  flex-shrink: 0;
+  overflow: hidden;
 }
 
-/* Cycling colors for album art placeholders */
+.chart-entry__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Cycling gradient fallbacks for entries without artwork */
 .chart-entry:nth-child(10n+1) .chart-entry__image { background: linear-gradient(135deg, #e85d75cc, #e85d7566); }
 .chart-entry:nth-child(10n+2) .chart-entry__image { background: linear-gradient(135deg, #4a90d9cc, #4a90d966); }
 .chart-entry:nth-child(10n+3) .chart-entry__image { background: linear-gradient(135deg, #2ecc71cc, #2ecc7166); }
