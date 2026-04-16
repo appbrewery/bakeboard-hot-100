@@ -1,0 +1,2822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bakeboard Hot 100 - Week of April 19, 2014</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:ital,wght@0,400;0,500;0,600;0,700;1,700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/bakeboard-hot-100/css/style.css">
+</head>
+<body>
+
+  <!-- Zone A: Top navbar -->
+  <nav class="top-nav">
+    <div class="top-nav__inner">
+      <div class="top-nav__left">
+        <span class="top-nav__logo">Bakeboard</span>
+        <ul class="top-nav__links">
+          <li><a href="#">Charts</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Video</a></li>
+          <li><a href="#">Photos</a></li>
+          <li><a href="#">Pro</a></li>
+          <li><a href="#">Newsletters</a></li>
+        </ul>
+      </div>
+      <div class="top-nav__right">
+        <a href="#" class="top-nav__subscribe">Subscribe</a>
+        <a href="#" class="top-nav__sign-in">Sign In</a>
+        <button class="top-nav__search" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Chart sub-navigation -->
+  <div class="chart-subnav">
+    <div class="chart-subnav__inner">
+      <a href="#" class="chart-subnav__link">Bakeboard 200</a>
+      <a href="#" class="chart-subnav__link chart-subnav__link--active">Hot 100</a>
+      <a href="#" class="chart-subnav__link">Hip-Hop/R&amp;B Songs</a>
+      <a href="#" class="chart-subnav__link">Country Songs</a>
+      <a href="#" class="chart-subnav__link">View All</a>
+    </div>
+  </div>
+
+  <div class="chart-content">
+
+    <!-- Zone B: Chart title and date -->
+    <div class="chart-header">
+      <h1 class="chart-header__title">The Hot 100</h1>
+      <p class="chart-header__date">Week of April 19, 2014</p>
+      <!-- Calendar dropdown (JS-powered, not scraped) -->
+      <div class="cal-backdrop" id="backdrop"></div>
+      <div class="date-trigger-wrapper">
+        <div class="date-trigger" id="trigger">
+          Week of <span class="date-trigger__date" id="trigger-date">April 19, 2014</span>
+          <span class="chevron">&#9660;</span>
+        </div>
+        <div class="cal-dropdown" id="calDropdown">
+          <div class="cal">
+            <div class="cal-header">
+              <span class="cal-month" id="calMonth"></span>
+              <span class="cal-year" id="calYear"></span>
+              <div class="cal-nav">
+                <button id="prevMonth" aria-label="Previous month">&#8249;</button>
+                <button id="nextMonth" aria-label="Next month">&#8250;</button>
+              </div>
+            </div>
+            <div class="cal-dow">
+              <span>Su</span><span>Mo</span><span>Tu</span>
+              <span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+            </div>
+            <div class="cal-grid" id="calGrid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Column headers -->
+    <div class="chart-list__header">
+      <span></span>
+      <span></span>
+      <span class="chart-list__header-label">LAST WEEK</span>
+      <span class="chart-list__header-label">PEAK</span>
+      <span class="chart-list__header-label">WKS ON CHART</span>
+      <span></span>
+    </div>
+
+    <!-- Zone D: Chart entries (scraped by students) -->
+    <div class="chart-list">
+      
+      <div class="chart-entry chart-entry--steady" data-rank="1">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">1</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Happy</h3>
+          <span class="chart-entry__artist">Pharrell Williams</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">1</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">1</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">14</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="2">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">2</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">All Of Me</h3>
+          <span class="chart-entry__artist">John Legend</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">2</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">2</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">26</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="3">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">3</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Dark Horse</h3>
+          <span class="chart-entry__artist">Katy Perry Featuring Juicy J</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">3</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">1</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">29</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="4">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">4</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Talk Dirty</h3>
+          <span class="chart-entry__artist">Jason Derulo Featuring 2 Chainz</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">4</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">3</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">16</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="5">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">5</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Let It Go</h3>
+          <span class="chart-entry__artist">Idina Menzel</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">5</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">5</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">19</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="6">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">6</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Pompeii</h3>
+          <span class="chart-entry__artist">Bastille</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">6</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">5</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">34</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="7">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">7</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Team</h3>
+          <span class="chart-entry__artist">Lorde</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">7</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">6</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">28</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="8">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">8</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Counting Stars</h3>
+          <span class="chart-entry__artist">OneRepublic</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">9</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">2</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">42</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="9">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">9</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">The Man</h3>
+          <span class="chart-entry__artist">Aloe Blacc</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">8</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">8</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">15</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="10">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">10</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Turn Down For What</h3>
+          <span class="chart-entry__artist">DJ Snake &amp; Lil Jon</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">10</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">10</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">15</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="11">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">11</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Best Day Of My Life</h3>
+          <span class="chart-entry__artist">American Authors</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">12</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">11</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">21</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="12">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">12</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Loyal</h3>
+          <span class="chart-entry__artist">Chris Brown Featuring Lil Wayne &amp; French Montana Or Too $hort Or Tyga</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">14</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">12</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">12</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="13">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">13</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Timber</h3>
+          <span class="chart-entry__artist">Pitbull Featuring Ke$ha</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">13</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">1</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">26</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="14">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">14</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Not A Bad Thing</h3>
+          <span class="chart-entry__artist">Justin Timberlake</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">20</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">14</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">6</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="15">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">15</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Show Me</h3>
+          <span class="chart-entry__artist">Kid Ink Featuring Chris Brown</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">15</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">13</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">22</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="16">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">16</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Hey Brother</h3>
+          <span class="chart-entry__artist">Avicii</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">16</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">16</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">18</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="17">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">17</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Drunk In Love</h3>
+          <span class="chart-entry__artist">Beyonce Featuring Jay Z</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">11</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">2</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">16</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="18">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">18</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Story Of My Life</h3>
+          <span class="chart-entry__artist">One Direction</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">17</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">6</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">23</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="19">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">19</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Say Something</h3>
+          <span class="chart-entry__artist">A Great Big World &amp; Christina Aguilera</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">21</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">4</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">22</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="20">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">20</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">#SELFIE</h3>
+          <span class="chart-entry__artist">The Chainsmokers</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">18</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">16</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">6</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="21">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">21</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Let Her Go</h3>
+          <span class="chart-entry__artist">Passenger</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">19</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">5</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">36</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="22">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">22</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">This Is How We Roll</h3>
+          <span class="chart-entry__artist">Florida Georgia Line Ft. Jason Derulo &amp; Luke Bryan</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">26</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">22</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">9</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="23">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">23</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Animals</h3>
+          <span class="chart-entry__artist">Martin Garrix</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">24</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">23</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">29</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="24">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">24</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Bottoms Up</h3>
+          <span class="chart-entry__artist">Brantley Gilbert</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">28</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">24</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">16</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="25">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">25</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Wake Me Up!</h3>
+          <span class="chart-entry__artist">Avicii</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">22</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">4</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">41</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="26">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">26</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Play It Again</h3>
+          <span class="chart-entry__artist">Luke Bryan</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">40</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">26</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">4</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="27">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">27</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Burn</h3>
+          <span class="chart-entry__artist">Ellie Goulding</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">23</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">13</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">31</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="28">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">28</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Na Na</h3>
+          <span class="chart-entry__artist">Trey Songz</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">30</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">28</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">11</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="29">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">29</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Demons</h3>
+          <span class="chart-entry__artist">Imagine Dragons</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">27</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">6</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">50</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="30">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">30</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">The Monster</h3>
+          <span class="chart-entry__artist">Eminem Featuring Rihanna</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">25</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">1</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">23</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="31">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">31</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Royals</h3>
+          <span class="chart-entry__artist">Lorde</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">29</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">1</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">40</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="32">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">32</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Human</h3>
+          <span class="chart-entry__artist">Christina Perri</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">49</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">32</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">9</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="33">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">33</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">La La La</h3>
+          <span class="chart-entry__artist">Naughty Boy Featuring Sam Smith</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">31</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">31</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">7</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="34">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">34</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Ain&#39;t It Fun</h3>
+          <span class="chart-entry__artist">Paramore</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">41</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">34</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">6</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="35">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">35</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Partition</h3>
+          <span class="chart-entry__artist">Beyonce</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">38</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">23</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">13</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="36">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">36</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Drink To That All Night</h3>
+          <span class="chart-entry__artist">Jerrod Niemann</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">34</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">34</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">14</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="37">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">37</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Neon Lights</h3>
+          <span class="chart-entry__artist">Demi Lovato</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">39</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">36</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">15</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="38">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">38</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Give Me Back My Hometown</h3>
+          <span class="chart-entry__artist">Eric Church</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">43</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">38</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">13</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="39">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">39</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Radioactive</h3>
+          <span class="chart-entry__artist">Imagine Dragons</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">37</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">3</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">84</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="40">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">40</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Doin&#39; What She Likes</h3>
+          <span class="chart-entry__artist">Blake Shelton</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">36</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">35</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">12</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="41">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">41</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">My Hitta</h3>
+          <span class="chart-entry__artist">YG Featuring Jeezy &amp; Rich Homie Quan</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">33</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">19</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">27</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="42">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">42</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">19 You + Me</h3>
+          <span class="chart-entry__artist">Dan + Shay</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">54</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">42</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">14</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="43">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">43</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Paranoid</h3>
+          <span class="chart-entry__artist">Ty Dolla $ign Featuring B.o.B</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">35</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">29</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">16</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="44">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">44</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Cop Car</h3>
+          <span class="chart-entry__artist">Keith Urban</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">42</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">41</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">10</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="45">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">45</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Can&#39;t Remember To Forget You</h3>
+          <span class="chart-entry__artist">Shakira Featuring Rihanna</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">32</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">15</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">12</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="46">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">46</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">The Worst</h3>
+          <span class="chart-entry__artist">Jhene Aiko</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">44</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">44</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">9</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="47">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">47</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Classic</h3>
+          <span class="chart-entry__artist">MKTO</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">65</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">47</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">8</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="48">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">48</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Get Me Some Of That</h3>
+          <span class="chart-entry__artist">Thomas Rhett</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">48</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">48</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">13</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="49">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">49</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Roar</h3>
+          <span class="chart-entry__artist">Katy Perry</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">46</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">1</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">35</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="50">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">50</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Rewind</h3>
+          <span class="chart-entry__artist">Rascal Flatts</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">55</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">50</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">12</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="51">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">51</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Mmm Yeah</h3>
+          <span class="chart-entry__artist">Austin Mahone Featuring Pitbull</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">62</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">51</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">7</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="52">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">52</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Do You Want To Build A Snowman?</h3>
+          <span class="chart-entry__artist">Kristen Bell, Agatha Lee Monn &amp; Katie Lopez</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">51</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">51</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">15</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="53">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">53</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Stoner</h3>
+          <span class="chart-entry__artist">Young Thug</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">50</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">47</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">8</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="54">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">54</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Goodnight Kiss</h3>
+          <span class="chart-entry__artist">Randy Houser</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">52</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">52</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">13</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="55">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">55</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Trophies</h3>
+          <span class="chart-entry__artist">Young Money Featuring Drake</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">60</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">55</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">5</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="56">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">56</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Fancy</h3>
+          <span class="chart-entry__artist">Iggy Azalea Featuring Charli XCX</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">70</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">56</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">5</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="57">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">57</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Wild Wild Love</h3>
+          <span class="chart-entry__artist">Pitbull Featuring G.R.L.</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">82</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">57</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">6</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="58">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">58</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Automatic</h3>
+          <span class="chart-entry__artist">Miranda Lambert</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">63</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">58</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">7</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="59">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">59</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Who Do You Love?</h3>
+          <span class="chart-entry__artist">YG Featuring Drake</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">59</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">54</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">4</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--new" data-rank="60">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">60</span>
+          <span class="chart-entry__arrow chart-entry__arrow--new">NEW</span>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">She Looks So Perfect</h3>
+          <span class="chart-entry__artist">5 Seconds Of Summer</span>
+          
+          <span class="chart-entry__badge chart-entry__badge--new">NEW</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">-</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">60</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">1</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="61">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">61</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Let It Go</h3>
+          <span class="chart-entry__artist">Demi Lovato</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">57</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">38</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">19</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="62">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">62</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Beat Of The Music</h3>
+          <span class="chart-entry__artist">Brett Eldredge</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">64</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">62</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">9</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="63">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">63</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">For The First Time In Forever</h3>
+          <span class="chart-entry__artist">Kristen Bell &amp; Idina Menzel</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">61</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">57</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">15</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="64">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">64</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Sleeping With A Friend</h3>
+          <span class="chart-entry__artist">Neon Trees</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">56</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">56</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">6</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="65">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">65</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Me And My Broken Heart</h3>
+          <span class="chart-entry__artist">Rixton</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">87</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">65</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">2</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="66">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">66</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Magic</h3>
+          <span class="chart-entry__artist">Coldplay</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">67</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">24</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">5</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="67">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">67</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">I Hold On</h3>
+          <span class="chart-entry__artist">Dierks Bentley</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">53</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">40</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">16</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--new" data-rank="68">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">68</span>
+          <span class="chart-entry__arrow chart-entry__arrow--new">NEW</span>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Stay With Me</h3>
+          <span class="chart-entry__artist">Sam Smith</span>
+          
+          <span class="chart-entry__badge chart-entry__badge--new">NEW</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">-</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">68</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">1</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="69">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">69</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Move That Doh</h3>
+          <span class="chart-entry__artist">Future Featuring Pharrell, Pusha T &amp; Casino</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">75</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">69</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">4</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="70">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">70</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Man Of The Year</h3>
+          <span class="chart-entry__artist">ScHoolboy Q</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">68</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">62</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">8</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="71">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">71</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">When She Says Baby</h3>
+          <span class="chart-entry__artist">Jason Aldean</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">69</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">38</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">19</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="72">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">72</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Summer</h3>
+          <span class="chart-entry__artist">Calvin Harris</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">84</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">69</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">3</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="73">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">73</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Headlights</h3>
+          <span class="chart-entry__artist">Eminem Featuring Nate Ruess</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">73</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">73</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">4</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="74">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">74</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Lettin&#39; The Night Roll</h3>
+          <span class="chart-entry__artist">Justin Moore</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">80</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">74</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">7</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="75">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">75</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Red Lights</h3>
+          <span class="chart-entry__artist">Tiesto</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">86</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">75</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">4</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="76">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">76</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">John Doe</h3>
+          <span class="chart-entry__artist">B.o.B Featuring Priscilla</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">89</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">76</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">2</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="77">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">77</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Do I Wanna Know?</h3>
+          <span class="chart-entry__artist">Arctic Monkeys</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">71</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">70</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">18</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="78">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">78</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">The Walker</h3>
+          <span class="chart-entry__artist">Fitz And The Tantrums</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">83</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">78</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">6</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="79">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">79</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Empire</h3>
+          <span class="chart-entry__artist">Shakira</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">58</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">58</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">2</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="80">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">80</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Take Me Home</h3>
+          <span class="chart-entry__artist">Cash Cash Featuring Bebe Rexha</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">66</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">57</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">12</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="81">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">81</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Up Down (Do This All Day)</h3>
+          <span class="chart-entry__artist">T-Pain Featuring B.o.B</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">72</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">62</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">20</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="82">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">82</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Invisible</h3>
+          <span class="chart-entry__artist">Hunter Hayes</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">96</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">44</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">7</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="83">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">83</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Part II (On The Run)</h3>
+          <span class="chart-entry__artist">Jay Z Featuring Beyonce</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">79</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">77</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">8</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="84">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">84</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Beachin&#39;</h3>
+          <span class="chart-entry__artist">Jake Owen</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">94</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">84</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">2</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="85">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">85</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Lookin&#39; For That Girl</h3>
+          <span class="chart-entry__artist">Tim McGraw</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">92</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">85</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">3</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="86">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">86</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">On Top Of The World</h3>
+          <span class="chart-entry__artist">Imagine Dragons</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">91</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">79</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">10</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="87">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">87</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Whiskey In My Water</h3>
+          <span class="chart-entry__artist">Tyler Farr</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">98</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">87</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">2</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="88">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">88</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Helluva Life</h3>
+          <span class="chart-entry__artist">Frankie Ballard</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">78</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">51</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">18</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="89">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">89</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Adore You</h3>
+          <span class="chart-entry__artist">Miley Cyrus</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">81</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">21</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">17</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--new" data-rank="90">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">90</span>
+          <span class="chart-entry__arrow chart-entry__arrow--new">NEW</span>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Latch</h3>
+          <span class="chart-entry__artist">Disclosure Featuring Sam Smith</span>
+          
+          <span class="chart-entry__badge chart-entry__badge--new">NEW</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">-</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">90</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">3</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="91">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">91</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Ride</h3>
+          <span class="chart-entry__artist">SoMo</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">97</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">76</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">13</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="92">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">92</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Love Is An Open Door</h3>
+          <span class="chart-entry__artist">Kristen Bell &amp; Santino Fontana</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">90</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">49</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">4</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="93">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">93</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Oceans (Where Feet May Fail)</h3>
+          <span class="chart-entry__artist">Hillsong UNITED</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">95</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">83</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">11</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="94">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">94</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Beating Heart</h3>
+          <span class="chart-entry__artist">Ellie Goulding</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">88</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">88</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">3</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--new" data-rank="95">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">95</span>
+          <span class="chart-entry__arrow chart-entry__arrow--new">NEW</span>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Or Nah</h3>
+          <span class="chart-entry__artist">Ty Dolla $ign Featuring Wiz Khalifa &amp; DJ Mustard</span>
+          
+          <span class="chart-entry__badge chart-entry__badge--new">NEW</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">-</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">91</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">3</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--up" data-rank="96">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">96</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 1L9 7H1L5 1Z" fill="#27ae60"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Slow Me Down</h3>
+          <span class="chart-entry__artist">Sara Evans</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">100</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">89</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">3</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="97">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">97</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Young Girls</h3>
+          <span class="chart-entry__artist">Bruno Mars</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">74</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">32</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">14</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--new" data-rank="98">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">98</span>
+          <span class="chart-entry__arrow chart-entry__arrow--new">NEW</span>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Come With Me Now</h3>
+          <span class="chart-entry__artist">KONGOS</span>
+          
+          <span class="chart-entry__badge chart-entry__badge--new">NEW</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">-</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">98</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">1</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--steady" data-rank="99">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">99</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M1 5H9" stroke="#999" stroke-width="2"/><path d="M6 2L9 5L6 8" stroke="#999" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Odio</h3>
+          <span class="chart-entry__artist">Romeo Santos Featuring Drake</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">99</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">45</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">10</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+      <div class="chart-entry chart-entry--down" data-rank="100">
+        <div class="chart-entry__rank">
+          <span class="chart-entry__rank-number">100</span>
+          <svg class="chart-entry__arrow" width="10" height="10" viewBox="0 0 10 10"><path d="M5 9L1 3H9L5 9Z" fill="#e74c3c"/></svg>
+        </div>
+        <div class="chart-entry__info">
+          <h3 class="chart-entry__title">Everything I Shouldn&#39;t Be Thinking About</h3>
+          <span class="chart-entry__artist">Thompson Square</span>
+          
+        </div>
+        <div class="chart-entry__stats">
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">LW</span>
+            <span class="chart-entry__stat-value" data-stat="last-week">85</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">PEAK</span>
+            <span class="chart-entry__stat-value" data-stat="peak">69</span>
+          </div>
+          <div class="chart-entry__stat">
+            <span class="chart-entry__stat-label">WKS</span>
+            <span class="chart-entry__stat-value" data-stat="weeks-on-chart">12</span>
+          </div>
+        </div>
+        <div class="chart-entry__image"></div>
+      </div>
+      
+    </div>
+
+    <!-- Zone E: Footer -->
+    <footer class="site-footer">
+      <p>This is a practice website for educational purposes only. Not affiliated
+        with Billboard or Luminate. Song data sourced from public datasets.</p>
+    </footer>
+
+  </div>
+
+  <!-- Calendar: per-page config (data only), then shared widget script -->
+  <script>
+    const AVAILABLE_DATES = ["1959-01-26", "1960-10-10", "1961-04-24", "1962-12-22", "1963-05-25", "1963-12-28", "1970-08-01", "1970-08-15", "1971-09-18", "1971-10-30", "1972-01-01", "1974-04-13", "1974-07-27", "1978-04-15", "1980-02-16", "1980-07-12", "1983-02-19", "1983-11-26", "1984-04-28", "1985-06-15", "1988-03-26", "1988-04-16", "1988-10-22", "1989-12-02", "1990-11-10", "1991-10-26", "1991-11-30", "1992-01-04", "1993-01-23", "1994-03-26", "1995-03-11", "1995-06-17", "1996-08-10", "1996-09-07", "1996-10-05", "1997-01-18", "1997-06-21", "1999-01-09", "2000-08-12", "2000-11-18", "2001-05-12", "2001-07-14", "2001-07-21", "2001-12-22", "2002-06-08", "2003-03-08", "2003-10-04", "2004-06-19", "2004-07-24", "2005-06-11", "2005-09-03", "2005-10-01", "2007-02-03", "2007-02-24", "2007-06-02", "2007-06-16", "2008-11-22", "2010-08-14", "2011-02-05", "2011-04-16", "2011-05-28", "2013-03-16", "2013-05-11", "2014-02-08", "2014-04-19", "2014-06-28", "2014-10-18", "2015-03-28", "2015-04-04", "2015-04-18", "2016-03-12", "2016-05-14", "2016-12-17", "2017-04-08", "2017-06-10", "2017-11-11", "2019-01-26", "2020-08-15", "2021-05-15", "2021-05-29", "2022-01-29", "2022-06-04", "2022-07-30", "2022-08-06", "2023-02-04", "2023-11-18", "2024-06-29", "2024-11-23", "2025-04-12", "2025-07-05", "2025-07-26", "2025-09-27", "2026-02-07", "2026-02-14", "2026-02-21", "2026-02-28", "2026-03-07", "2026-03-14", "2026-03-21", "2026-03-28", "2026-04-04", "2026-04-11"];
+    const CURRENT_CHART_DATE = "2014-04-19";
+    const BASE_PATH = "/bakeboard-hot-100";
+  </script>
+  <script src="/bakeboard-hot-100/js/calendar.js"></script>
+
+</body>
+</html>
